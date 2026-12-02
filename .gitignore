@@ -1,0 +1,14 @@
+# Executable files
+*.exe
+*.out
+*.app
+
+# Intermediate files
+*.o
+*.obj
+*.i
+*.s
+
+# IDE folders
+.vscode/
+.idea/
